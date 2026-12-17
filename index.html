@@ -275,7 +275,7 @@ footer a{color:var(--lake)}
   const cur=()=>root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
   const paint=()=>btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===cur())));
   let saved=null;try{saved=localStorage.getItem('mnnatp-theme')}catch(e){}
-  if(saved)root.dataset.theme=saved;
+  root.dataset.theme=saved||'light';
   btns.forEach(b=>b.addEventListener('click',()=>{root.dataset.theme=b.dataset.t;try{localStorage.setItem('mnnatp-theme',b.dataset.t)}catch(e){}paint()}));
   new MutationObserver(paint).observe(root,{attributes:true,attributeFilter:['data-theme']});
   paint();
