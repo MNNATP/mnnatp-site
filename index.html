@@ -302,25 +302,62 @@ nav a:hover{color:var(--green)}
 </div></section>
 
 <style>
-.give{background:var(--navy);color:#fff}.give h2{color:#fff}
-.give .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:center}
-.bars{display:grid;gap:12px}
-.bar{display:grid;grid-template-columns:9em minmax(0,1fr) 4.5em;gap:12px;align-items:center;font-size:15px}
+.give{background:var(--navy);color:#fff;padding:clamp(56px,8vw,104px) 0}
+.give h2{color:#fff}.give a{color:#9fd0ff}
+.give .eyebrow{color:#b9e08f;font-weight:700;font-size:15px;margin:0 0 10px}
+.give .lead{font-size:19px;color:#dce7f2;max-width:40em}
+.gv{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
+.org{background:#fff;color:#171716;border-radius:12px;padding:clamp(22px,3vw,34px);border-top:6px solid var(--lime)}
+.org h3{font-size:clamp(24px,3vw,30px);color:#10436d;margin-bottom:4px}
+.org .where{color:#4d4e4f;margin:0 0 14px}
+.org ul{margin:12px 0 0;padding-left:20px}.org li{margin:4px 0}
+.org a{color:#1b70b5}
+.org .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.org .btn{color:#fff}.org .btn.ghost{color:#227d31}
+.help{margin-top:18px;padding:12px 14px;background:#edf7ff;border-radius:8px;font-size:15px}
+.tot{font-family:Poppins;font-weight:300;font-size:clamp(56px,8vw,88px);line-height:1;color:#fff}
+.tot small{display:block;font-family:Roboto;font-size:16px;color:#dce7f2;margin-top:8px}
+.bars{display:grid;gap:12px;margin-top:26px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;gap:12px;align-items:center;font-size:15px}
 .bar i{display:block;height:22px;border-radius:4px;background:#6fb0e6}
 .bar.total i{background:var(--lime)}
 .bar b{text-align:right}
-@media(max-width:820px){.give .wrap{grid-template-columns:minmax(0,1fr)}}
+.why{margin-top:28px;font-size:16px;color:#dce7f2;border-left:4px solid var(--lime);padding-left:16px}
+@media(max-width:860px){.gv{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.bar{grid-template-columns:6.5em minmax(0,1fr) 4em}}
 </style>
 <section class="give" id="giving"><div class="wrap">
-  <div>
-    <h2>Giving back where we meet</h2>
-    <p style="color:#d3deec">At each fall conference the chapter supports a local nonprofit. In 2026, St. Cloud attendees raised money for Anna Marie's Alliance, which supports survivors of relationship abuse, and the chapter matched it.</p>
-  </div>
-  <div class="bars" aria-label="2026 donation to Anna Marie's Alliance">
-    <div class="bar"><span>Attendee gifts</span><span><i style="width:57.7%"></i></span><b>$681</b></div>
-    <div class="bar"><span>Chapter match</span><span><i style="width:42.3%"></i></span><b>$500</b></div>
-    <div class="bar total"><span><strong>Total gift</strong></span><span><i style="width:100%"></i></span><b>$1,181</b></div>
+  <p class="eyebrow">Giving back</p>
+  <h2>Supporting the communities where we gather</h2>
+  <p class="lead">Our members serve Minnesota families every day. When we come together, we give back too. At the 2026 Annual Meeting &amp; Fall Conference in St. Cloud, attendees and the chapter raised $1,181 for a local organization doing life-changing work.</p>
+  <div class="gv">
+    <article class="org">
+      <h3>Anna Marie's Alliance</h3>
+      <p class="where">St. Cloud, Minnesota · 2026 community partner</p>
+      <p>Since 1979, Anna Marie's Alliance has supported people affected by relationship abuse across central Minnesota, serving more than 22,000 survivors. Its work includes:</p>
+      <ul>
+        <li>Emergency shelter for women and their children, including space for their pets</li>
+        <li>Transitional housing and help rebuilding stable lives</li>
+        <li>Advocates available 24 hours a day, every day</li>
+        <li>Youth programs, prevention and community education</li>
+        <li>The Holding Hope supervised visitation center</li>
+      </ul>
+      <div class="acts">
+        <a class="btn" href="https://www.annamaries.org/">Visit annamaries.org</a>
+        <a class="btn ghost" href="https://secure.givelively.org/donate/anna-marie-s-alliance">Donate</a>
+        <a class="btn ghost" href="https://annamariescommunity.org/volunteer/">Volunteer</a>
+      </div>
+      <p class="help">Need help? Anna Marie's advocates answer day or night at <a href="tel:+13202536900">320-253-6900</a>.</p>
+    </article>
+    <div>
+      <div class="tot">$1,181<small>Given to Anna Marie's Alliance in 2026</small></div>
+      <div class="bars" aria-label="2026 gift to Anna Marie's Alliance">
+        <div class="bar"><span>Attendee gifts</span><span><i style="width:57.7%"></i></span><b>$681</b></div>
+        <div class="bar"><span>Chapter match</span><span><i style="width:42.3%"></i></span><b>$500</b></div>
+        <div class="bar total"><span><strong>Total gift</strong></span><span><i style="width:100%"></i></span><b>$1,181</b></div>
+      </div>
+      <p class="why">Thank you to everyone in St. Cloud who gave. Every dollar stayed in the community that hosted us.</p>
+    </div>
   </div>
 </div></section>
 
