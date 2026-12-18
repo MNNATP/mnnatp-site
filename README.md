@@ -19,6 +19,15 @@ Status: draft preview for board review. The page carries a `noindex` tag until l
 
 1. Remove the `<meta name="robots" content="noindex, nofollow">` tag.
 2. Remove the yellow draft banner and the light/dark toggle script.
-3. Point mnnatptax.com at Netlify (keep Google Workspace MX/TXT records).
+3. Point mnnatptax.com at Netlify: replace only the Squarespace Domain Forwarding A records (and remove the Workspace naked-domain redirect). Keep MX smtp.google.com and all TXT/CNAME email records below.
 4. Update event JSON-LD when events change; drop past events.
 5. Submit the sitemap in Google Search Console.
+
+## Email DNS (done 2026-12-18, Squarespace)
+
+- TXT @ — SPF: v=spf1 include:_spf.google.com include:zcsend.net ~all (Google Workspace + Zoho Campaigns; one SPF record only)
+- TXT 181315._domainkey — Zoho Campaigns DKIM
+- TXT google._domainkey — Google Workspace DKIM
+- TXT _dmarc — v=DMARC1; p=none (monitoring; tighten later)
+- CNAME zma — 952018125.zcsend.net (Zoho custom return path)
+- MX @ — smtp.google.com (Workspace mail)
