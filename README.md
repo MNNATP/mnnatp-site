@@ -2,7 +2,9 @@
 
 Static site for the Minnesota Chapter of the National Association of Tax Professionals (mnnatptax.com).
 
-- `index.html` — the whole site (one page, no build step)
+- `index.html` — home page
+- `scholarships.html` — scholarship program page (served at /scholarships)
+- No build step
 - `logo-mn.png` — NATP Minnesota logo
 
 Hosting: Netlify, deploying from the `main` branch of MNNATP/mnnatp-site. No build command; publish directory is the repo root.
@@ -17,11 +19,13 @@ Status: draft preview for board review. The page carries a `noindex` tag until l
 
 ## Launch checklist
 
-1. Remove the `<meta name="robots" content="noindex, nofollow">` tag.
-2. Remove the yellow draft banner and the light/dark toggle script.
-3. Point mnnatptax.com at Netlify: replace only the Squarespace Domain Forwarding A records (and remove the Workspace naked-domain redirect). Keep MX smtp.google.com and all TXT/CNAME email records below.
-4. Update event JSON-LD when events change; drop past events.
-5. Submit the sitemap in Google Search Console.
+1. Remove the `<meta name="robots" content="noindex, nofollow">` tag from BOTH `index.html` and `scholarships.html`.
+2. On both pages, delete only the block marked `DRAFT ONLY` (the `.draft`/`.tog` style block), the `.draft` banner div and the toggle `<script>`. Do not delete the header/nav style block below it. The site then renders in light mode only.
+3. Update the copyright year in both footers.
+4. Point mnnatptax.com at Netlify: replace only the Squarespace Domain Forwarding A records (and remove the Workspace naked-domain redirect). Keep MX smtp.google.com and all TXT/CNAME email records below.
+5. Confirm info@ and scholarships@ deliver (info@ group members added).
+6. Submit the sitemap in Google Search Console.
+7. After Jan 11, 2027: update hero, "Next event" card, event card and JSON-LD; drop past events.
 
 ## Email DNS (done 2026-12-18, Squarespace)
 
